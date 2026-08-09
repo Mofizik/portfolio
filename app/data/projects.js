@@ -4,14 +4,14 @@ const projects = [
         'image' : '/images/projects/exs24.jpeg',
         'title' : 'Эксперт Сервис',
         'text': 'Эксперт сервис - предприятие для качественного комплексного обслуживания объектов недвижимости. Реализован адаптивный дизайн и постоянная поддержка',
-        'link': 'exs24.ru'
+        'link': 'https://exs24.ru'
     },
     {
         'id' : 2,
         'image' : '/images/projects/putorana.jpg',
         'title' : 'Путорана Тревел',
         'text': 'Многостраничный сайт с системой бронирования по подбору туров на природную достопримечательность',
-        'link': 'https://mofizik.github.io/space-tourism/'
+        'link': 'https://putorana.travel'
     },
     {
         'id' : 3,
