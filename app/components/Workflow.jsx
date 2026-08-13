@@ -3,7 +3,7 @@ import workflow from '../data/workflow'
 const Workflow = (wf) => {
   return (
     <div className='container flex flex-col justify-between gap-12 relative'>
-      <div className="vertical-line h-full absolute z-[-10] top-0 left-1/2 -translate-x-1/2"></div>
+      <div className="vertical-line h-[85%] absolute z-[-10] top-0 left-1/2 -translate-x-1/2"></div>
       {workflow.map(item => (
         <div key={item.id} className={`workflow-item ${item.id % 2 != 0 ? 'ml-auto flex-row-reverse' : 'mr-auto text-right'}`}>
           <div className="flex flex-col gap-4">
