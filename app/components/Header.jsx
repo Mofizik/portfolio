@@ -34,7 +34,7 @@ const Header = () => {
         </ul>
         <a href="https://t.me/mofizik">
           <div className="flex gap-1">
-            <Image src="icons/message.svg" alt="message" width={32} height={32} />
+            <Image src="icons/msg.svg" alt="message" width={32} height={32} />
             <span className='uppercase'>связаться</span>
           </div>
         </a>
