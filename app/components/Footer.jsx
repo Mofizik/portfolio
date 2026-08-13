@@ -10,7 +10,7 @@ const Footer = () => {
         <div className="contact-block mb-4 p-4">
             <motion.h1 
             ref={ref} initial={{ opacity: 0, x: -100 }} animate={isInView ? { opacity: 1, x: 0 } : {}} transition={{ type: "spring", duration: 0.5 }} className='lg:text-7xl md:text-5xl text-4xl lg:font-normal font-medium md:text-left text-center'>Готовы работать вместе?</motion.h1>
-            <a href="mailto:ilyakatereniuk@gmail.com"><button className='button primary'>связаться</button></a>
+            <a href="https://t.me/mofizik"><button className='button primary'>связаться</button></a>
         </div>
         <div className="mb-7">
             <p className="subheader text-center">Контакты</p>

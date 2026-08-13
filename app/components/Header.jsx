@@ -30,8 +30,9 @@ const Header = () => {
           <li><a href="#">Главная</a></li>
           <li><a href="#projects">Проекты</a></li>
           <li><a href="#skills">Навыки</a></li>
+          <li><a href="#workflow">Ход работы</a></li>
         </ul>
-        <a href="mailto:ilyakatereniuk@gmail.com">
+        <a href="https://t.me/mofizik">
           <div className="flex gap-1">
             <Image src="icons/message.svg" alt="message" width={32} height={32} />
             <span className='uppercase'>связаться</span>
@@ -41,7 +42,7 @@ const Header = () => {
 
       {/* Mobile Header */}
       <div className="md:hidden flex justify-between w-full">
-        <a href="mailto:ilyakatereniuk@gmail.com">
+        <a href="https://t.me/mofizik">
           <div className="flex gap-1">
             <span className='uppercase'>связаться</span>
           </div>
@@ -67,6 +68,7 @@ const Header = () => {
           <li><a href="#">Главная</a></li>
           <li><a href="#projects">Проекты</a></li>
           <li><a href="#skills">Навыки</a></li>
+          <li><a href="#workflow">Ход работы</a></li>
         </ul>
         <div className="absolute bottom-4 left-0 flex justify-center gap-12">
           <a href="https://t.me/Mofizik" target='_blank'><img src="icons/telegram.svg" alt="telegram" /></a>
