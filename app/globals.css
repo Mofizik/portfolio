@@ -173,6 +173,9 @@ section{
         margin-right: auto;
         margin-left: auto;
     }
+    .workflow-item{
+        width: 100%;
+    }
 }
 @media screen and (max-width: 768px) {
     .container{
