@@ -7,7 +7,7 @@ const Hero = () => {
             <div className='h-full pt-32'>
                 <h1>Привет, меня зовут Илья</h1>
                 <h3 className='mb-4'>Я - Web разработчик из Красноярска</h3>
-                <div className="vertical-line" />
+                <div className="vertical-line h-[420px]" />
             </div>
             
         </div>

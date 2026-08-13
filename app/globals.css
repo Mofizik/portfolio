@@ -75,7 +75,6 @@ section{
 }
 .vertical-line{
     width: 2px;
-    height: 420px;
     background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, var(--secondary) 62%, var(--primary) 100%);
     margin: 0 auto;
 }
@@ -147,6 +146,22 @@ section{
     height: 18px;
     background: linear-gradient(90deg, #1A72FF, #9131E9);
 }
+.bg-gradient{
+    background: linear-gradient(135deg, #1A72FF, #9131E9);
+}
+.workflow-item{
+    width: calc(50% + 1.75rem);
+    display: flex;
+    flex-direction: row;
+    align-items: top;
+    text-align: left;
+}
+.step-line{
+    position: absolute;
+    height: 3.5rem;
+    z-index: -10;
+}
+
 @media screen and (max-width: 1024px) {
     .container{
         padding: 0 4rem;

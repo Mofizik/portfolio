@@ -8,16 +8,16 @@ const CalltoAction = () => {
   const isInView = useInView(ref, { once: true, amount: 0.4 });
 
   return (
-    <div ref={ref} className="container flex lg:text-left text-center lg:mb-0 mb-28">
+    <div ref={ref} className="container flex lg:text-left text-center lg:mb-8 mb-28">
       <motion.div
         className="lg:w-7/12 w-full"
         initial={{ opacity: 0, y: 20 }}
         animate={isInView ? { opacity: 1, y: 0 } : {}}
         transition={{ type: "tween", duration: 0.8 }}
       >
-        <h2>Давайте работать вместе.</h2>
+        <h2>Немного обо мне</h2>
         <p className="subheader mb-8">
-          Разработка и верстка сайтов, добавление обратной связи, интеграция с API
+          Я Илья — веб-разработчик из Красноярска, студент ЛЭТИ (Питер). Делаю сайты для бизнеса на Next Js и Go — от лендингов до сайтов с бронированием. Окончил с отличием курс Яндекс Лицея по веб-разработке.
         </p>
         <motion.div
           className="flex gap-4 lg:justify-start justify-center"
@@ -25,7 +25,7 @@ const CalltoAction = () => {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ type: "tween", duration: 0.8 }}
         >
-          <a href="mailto:ilyakatereniuk@gmail.com">
+          <a href="https://t.me/mofizik" target="_blank" rel="noopener noreferrer">
             <motion.button
               initial={{ scale: 1 , boxShadow: "none" }}
               whileHover={{scale: 1.05, boxShadow: "0 0 10px rgba(58, 134, 255, 0.5)"}}

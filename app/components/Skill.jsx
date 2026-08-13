@@ -4,7 +4,6 @@ import {motion, useInView} from "motion/react"
 const Skill = ({skill}) => {
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, amount: 0.4 });
-  console.log(skill)
   const cN = skill.id % 2 === 0 ? 'flex lg:gap-24 mb-12 lg:flex-row flex-col-reverse' : 'flex lg:gap-24 mb-12 lg:flex-row-reverse flex-col-reverse'
   return (
     <>

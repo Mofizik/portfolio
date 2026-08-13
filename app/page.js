@@ -7,6 +7,7 @@ import Project from './components/Project'
 import skills from './data/skill'
 import Skill from './components/Skill'
 import Footer from './components/Footer'
+import Workflow from './components/Workflow'
 const page = () => {
   return (
     <main>
@@ -25,6 +26,12 @@ const page = () => {
         <div className="container lg:mb-12 mb-24">
           <h2 className='mb-12 lg:text-left text-center'>Навыки</h2>
           {skills.map(skill => <Skill key={skill.id} skill={skill} />)}
+        </div>
+      </section>
+      <section id="workflow">
+        <div className="container lg:mb-12 mb-24">
+          <h2 className='mb-12 lg:text-left text-center'>Как происходит работа</h2>
+          <Workflow/>
         </div>
       </section>
       <Footer></Footer>
