@@ -152,9 +152,8 @@ section{
 .workflow-item{
     width: calc(50% + 1.75rem);
     display: flex;
-    flex-direction: row;
     align-items: top;
-    text-align: left;
+    gap: 2rem;
 }
 .step-line{
     position: absolute;
